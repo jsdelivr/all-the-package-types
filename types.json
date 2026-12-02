@@ -7630,7 +7630,7 @@
     "t": "cors"
   },
   {
-    "p": "https://github.com/erdtman/COSE-JS",
+    "p": "https://github.com/erdtman/cose-js",
     "l": "cose-js",
     "t": "cose-js"
   },
