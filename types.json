@@ -12570,7 +12570,7 @@
     "t": "express-oauth-server"
   },
   {
-    "p": "https://github.com/kogosoftwarellc/open-api/tree/master/packages/express-openapi",
+    "p": "https://github.com/kogosoftwarellc/open-api",
     "l": "express-openapi",
     "t": "express-openapi"
   },
